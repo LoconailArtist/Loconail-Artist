@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#a96f61">
+<title>LOCO NAIL ARTIST</title>
+<style>
+:root {
+  --rose:#a96f61;
+  --rose-dark:#895448;
+  --beige:#f6f0e9;
+  --cream:#fffdfb;
+  --text:#493b36;
+  --muted:#8d7b73;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+}
+header{
+  background:var(--beige);
+  padding:22px 6%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.logo{text-align:center;color:var(--rose)}
+.logo strong{display:block;font-size:27px;letter-spacing:3px}
+.logo em{font-family:Georgia,serif;font-size:20px}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{
+  color:var(--text);
+  text-decoration:none;
+  font-size:14px;
+}
+nav a:hover{color:var(--rose)}
+.hero{
+  padding:75px 8%;
+  text-align:center;
+  background:linear-gradient(135deg,#f3e7df,#fbf7f2);
+}
+.hero small{letter-spacing:3px;color:var(--rose)}
+.hero h1{
+  font-family:Georgia,serif;
+  font-size:clamp(34px,6vw,58px);
+  font-weight:normal;
+  margin:18px 0;
+}
+.hero p{color:var(--muted);line-height:1.8}
+.btn{
+  display:inline-block;
+  background:var(--rose);
+  color:white;
+  padding:15px 28px;
+  border-radius:5px;
+  text-decoration:none;
+  border:0;
+  cursor:pointer;
+  font-size:14px;
+  letter-spacing:1px;
+}
+.btn:hover{background:var(--rose-dark)}
+section{padding:55px 7%;max-width:1200px;margin:auto}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{
+  font-family:Georgia,serif;
+  font-weight:normal;
+  font-size:32px;
+  color:var(--rose-dark);
+}
+.section-title p{color:var(--muted)}
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
+}
+.service{
+  background:white;
+  border:1px solid #eee4dc;
+  border-radius:9px;
+  padding:25px;
+  transition:.2s;
+}
+.service:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 25px #0000000c;
+}
+.service h3{
+  font-family:Georgia,serif;
+  font-weight:normal;
+  font-size:21px;
+}
+.price{color:var(--rose);font-size:23px;font-weight:bold}
+.duration{font-size:13px;color:var(--muted)}
+.service button{margin-top:15px;width:100%}
+.about{
+  background:var(--beige);
+  text-align:center;
+  max-width:none;
+}
+.about p{max-width:650px;margin:auto;line-height:1.9;color:var(--muted)}
+footer{
+  background:#493b36;
+  color:white;
+  text-align:center;
+  padding:30px 15px;
+  font-size:13px;
+}
+@media(max-width:600px){
+  header{justify-content:center}
+  nav{justify-content:center;gap:14px}
+  nav a{font-size:12px}
+  .hero{padding:55px 6%}
+  section{padding:42px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <strong>LOCO NAILS</strong>
+    <em>Artist</em>
+  </div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#prestations">Prestations</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero" id="accueil">
+    <small>LOCO NAIL ARTIST · SAINT-SAUVEUR</small>
+    <h1>La beauté jusqu'au bout des ongles</h1>
+    <p>Offrez-vous un moment rien que pour vous.<br>
+    Découvrez mes prestations et laissez parler votre créativité.</p>
+    <a class="btn" href="#prestations">DÉCOUVRIR LES PRESTATIONS</a>
+  </div>
+
+  <section id="prestations">
+    <div class="section-title">
+      <h2>Mes prestations</h2>
+      <p>Choisissez votre prestation pour préparer votre rendez-vous.</p>
+    </div>
+
+    <div class="services">
+      <article class="service">
+        <h3>Pose complète sur ongles naturels</h3>
+        <p class="price">35 €</p>
+        <p class="duration">45 minutes</p>
+        <button class="btn" onclick="choisir('Pose complète sur ongles naturels')">Choisir</button>
+      </article>
+
+      <article class="service">
+        <h3>Remplissage ongles naturels</h3>
+        <p class="price">30 €</p>
+        <p class="duration">45 minutes</p>
+        <button class="btn" onclick="choisir('Remplissage ongles naturels')">Choisir</button>
+      </article>
+
+      <article class="service">
+        <h3>Dépose ongles naturels</h3>
+        <p class="price">15 €</p>
+        <p class="duration">20 minutes</p>
+        <button class="btn" onclick="choisir('Dépose ongles naturels')">Choisir</button>
+      </article>
+
+      <article class="service">
+        <h3>Pose complète gel</h3>
+        <p class="price">50 €</p>
+        <p class="duration">90 minutes</p>
+        <button class="btn" onclick="choisir('Pose complète gel')">Choisir</button>
+      </article>
+
+      <article class="service">
+        <h3>Remplissage gel</h3>
+        <p class="price">45 €</p>
+        <p class="duration">75 minutes</p>
+        <button class="btn" onclick="choisir('Remplissage gel')">Choisir</button>
+      </article>
+
+      <article class="service">
+        <h3>Dépose gel</h3>
+        <p class="price">20 €</p>
+        <p class="duration">20 minutes</p>
+        <button class="btn" onclick="choisir('Dépose gel')">Choisir</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="apropos">
+    <div class="section-title">
+      <h2>Bienvenue chez LOCO NAIL ARTIST</h2>
+    </div>
+    <p>
+      Un espace dédié à la beauté de vos mains, à la créativité
+      et à votre bien-être. Chaque rendez-vous est un moment
+      personnalisé, adapté à vos envies.
+    </p>
+  </section>
+
+  <section id="contact">
+    <div class="section-title">
+      <h2>Prendre rendez-vous</h2>
+      <p>La réservation en ligne sera bientôt disponible.</p>
+      <button class="btn" onclick="alert('Le calendrier de réservation sera connecté prochainement.')">
+        RÉSERVER MON RENDEZ-VOUS
+      </button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  LOCO NAIL ARTIST · Saint-Sauveur près de Bergerac
+</footer>
+
+<script>
+function choisir(prestation){
+  document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
